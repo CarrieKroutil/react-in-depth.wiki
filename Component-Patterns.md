@@ -22,6 +22,10 @@ Managing complex component structures with the Composite pattern to build scalab
 
 # Summary pattern
 
-Creating clean components with the Summary pattern.
+Creating clean components with the Summary pattern is done by focusing on reducing code clutter and abstracting logic into custom hooks.
 
-<img width="578" height="542" alt="image" src="https://github.com/user-attachments/assets/e735f504-b832-4908-90fb-5561246a7171" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/9ee45ec2-4b5e-4885-837e-6383e3559170" />
+
+
+- Browse code example in JavaScript: https://www.reactindepth.dev/browse/ch02/user-summary/browse
+ - Further explained in book at https://livebook.manning.com/book/react-in-depth/chapter-2#173
